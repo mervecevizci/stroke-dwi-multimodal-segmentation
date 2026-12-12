@@ -1,0 +1,11 @@
+torch
+monai
+nnunetv2
+nibabel
+SimpleITK
+numpy
+scipy
+pandas
+openpyxl
+matplotlib
+fvcore
